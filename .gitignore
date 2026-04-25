@@ -1,0 +1,41 @@
+# Build output
+target/
+
+# Java
+*.class
+*.jar
+*.war
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+.mvn/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+out/
+
+# Logs
+logs/
+*.log
+spring.log
+
+# Environment files
+.env
+.env.local
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+
+# OS files
+.DS_Store
+Thumbs.db
